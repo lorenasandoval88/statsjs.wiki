@@ -1,6 +1,6 @@
 Welcome to the statsJs wiki!
 
-Loading st### atsJs: 
+###Loading statsJs: 
 
 **Use the await keyword with the dynamic import() function to load statsJs modules asynchronously.**
 
