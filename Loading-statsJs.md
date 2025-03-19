@@ -1,3 +1,3 @@
-****First, we use the await keyword with the dynamic import() function to load statsJs modules asynchronously.
+**** First, we use the await keyword with the dynamic import() function to load statsJs modules asynchronously.
 
 `sdk = await import("https://lorenasandoval88.github.io/statsJs/sdk.js")`
