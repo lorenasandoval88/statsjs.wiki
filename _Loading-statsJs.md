@@ -1,0 +1,1 @@
+First ,we use the await keyword with the dynamic import() function to load statsJs modules asynchronously.
