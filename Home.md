@@ -6,6 +6,9 @@ Welcome to the statsJs wiki!
 
 `sdk = await import("https://lorenasandoval88.github.io/statsJs/sdk.js")`
 
-**Next, we call the loadFile module**
+**Next, call the loadFile module**
 
-`sdk.loadFile()`
+`sdk.loadUI()`
+
+![image](https://github.com/user-attachments/assets/72956ec8-1631-4e8a-b158-6ee7b115af36)
+
