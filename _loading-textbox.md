@@ -3,8 +3,8 @@
 There are default options such as textbox color, border, height, width etc. 
 You can change this by adding the following to the function parameters.
 
-   { width: width = 300,
+  ` { width: width = 300,
     height: height = 150, 
     border: border = "2px solid",
-    color: color = "red", }
+    color: color = "red", }`
 
