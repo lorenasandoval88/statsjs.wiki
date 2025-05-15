@@ -4,8 +4,9 @@
 
 #### Optionally, provide parameters:
 
-`sdk.pca.plot({data:scores, divId:"someId"})`
+```sdk.pca.plot({data:scores, divId:"someId"})```
 
+#### parameters:
 ``` 
 {divid: "divid", data: data, width: width, height: height, colors:["red", "blue", "green"]}
 ```
