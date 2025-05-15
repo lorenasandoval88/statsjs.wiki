@@ -1,4 +1,4 @@
-### Loading the PCA plot only:
+### PCA plot code in one line:
 
 `const sdk = await import("https://episphere.github.io/statsJs/sdk.js").pca.plot()`
 
