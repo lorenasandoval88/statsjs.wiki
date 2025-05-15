@@ -10,7 +10,7 @@
 
 ```{divid: "divid", data: data, width: width, height: height, colors:["red", "blue", "green"]}```
 
-#### data format
+#### data format(JSON):
 
 ```
 [0:{sepal_length: 5.1, sepal_width: 3.5, petal_length: 1.4, petal_width: 0.2, species: 'setosa'}
