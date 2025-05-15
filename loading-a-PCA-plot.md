@@ -8,7 +8,7 @@
 
 #### parameters include:
 
-```{divid: "divid", data: data, width: width, height: height, colors:["red", "blue", "green"]}```
+```{divid: "someId", data: data, width: width, height: height, colors:["red", "blue", "green"]}```
 
 #### data format(JSON):
 
