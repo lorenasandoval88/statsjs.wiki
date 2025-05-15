@@ -1,6 +1,6 @@
 ### Loading the PCA plot only:
 
-`sdk = await import("https://episphere.github.io/statsJs/sdk.js").pca.plot()`
+`const sdk = await import("https://episphere.github.io/statsJs/sdk.js").pca.plot()`
 
 #### Optionally, provide parameters:
 
@@ -8,10 +8,9 @@
 
 #### parameters include:
 
-```{divid: "divid", data: data, width: width, height: height, colors:["red", "blue", "green"]}
-```
+```{divid: "divid", data: data, width: width, height: height, colors:["red", "blue", "green"]}```
 
-#### data format"
+#### data format
 
 ```[0:{sepal_length: 5.1, sepal_width: 3.5, petal_length: 1.4, petal_width: 0.2, species: 'setosa'}
 1: {sepal_length: 4.9, sepal_width: 3, petal_length: 1.4, petal_width: 0.2, species: 'setosa'}
